@@ -4,7 +4,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>鹤野无岸 · AI技术日报 (2026年12月02日)</title>
+  <title>鹤野无岸 · AI技术日报 (2026年12月04日)</title>
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
   <style>
     * {
@@ -408,9 +408,9 @@
       </div>
       <h1 class="page-title">AI技术日报</h1>
       <div class="date-info">
-        <span><i class="far fa-calendar"></i> 2026年12月02日</span>
-        <span><i class="far fa-clock"></i> 21:47 更新</span>
-        <span><i class="fas fa-wifi"></i> 13篇文章</span>
+        <span><i class="far fa-calendar"></i> 2026年12月04日</span>
+        <span><i class="far fa-clock"></i> 01:17 更新</span>
+        <span><i class="fas fa-wifi"></i> 60篇文章</span>
       </div>
     </header>
 
@@ -423,11 +423,11 @@
       <div class="stats-grid">
         <div class="stat-item">
           <div class="stat-label">文章总数</div>
-          <div class="stat-value">13</div>
+          <div class="stat-value">60</div>
         </div>
         <div class="stat-item">
           <div class="stat-label">来源数量</div>
-          <div class="stat-value">5</div>
+          <div class="stat-value">6</div>
         </div>
         <div class="stat-item">
           <div class="stat-label">时间范围</div>
@@ -440,19 +440,27 @@
     <div class="source-tabs" id="sourceTabs">
       
         <div class="source-tab active"
+             onclick="filterArticles('Hacker News')"
+             data-source="Hacker News">
+          <i class="fas fa-newspaper"></i>
+          <span>Hacker News</span>
+          <span class="source-count">30</span>
+        </div>
+      
+        <div class="source-tab "
              onclick="filterArticles('Huxiu')"
              data-source="Huxiu">
           <i class="fas fa-newspaper"></i>
           <span>Huxiu</span>
-          <span class="source-count">3</span>
+          <span class="source-count">15</span>
         </div>
       
         <div class="source-tab "
-             onclick="filterArticles('OpenAI')"
-             data-source="OpenAI">
+             onclick="filterArticles('Anthropic')"
+             data-source="Anthropic">
           <i class="fas fa-newspaper"></i>
-          <span>OpenAI</span>
-          <span class="source-count">2</span>
+          <span>Anthropic</span>
+          <span class="source-count">1</span>
         </div>
       
         <div class="source-tab "
@@ -460,7 +468,7 @@
              data-source="The Verge">
           <i class="fas fa-newspaper"></i>
           <span>The Verge</span>
-          <span class="source-count">5</span>
+          <span class="source-count">9</span>
         </div>
       
         <div class="source-tab "
@@ -472,11 +480,11 @@
         </div>
       
         <div class="source-tab "
-             onclick="filterArticles('Anthropic')"
-             data-source="Anthropic">
+             onclick="filterArticles('OpenAI')"
+             data-source="OpenAI">
           <i class="fas fa-newspaper"></i>
-          <span>Anthropic</span>
-          <span class="source-count">1</span>
+          <span>OpenAI</span>
+          <span class="source-count">3</span>
         </div>
       
     </div>
@@ -484,10 +492,1000 @@
     <!-- 文章列表 -->
     <div class="article-list" id="articleList">
       
+    <div class="article-card" data-source="Hacker News">
+      <div class="article-header">
+        <a href="https://www.youtube.com/watch?v=e9w-cutHG4c" target="_blank" class="article-title">
+          Jeff Bezos Is Giving Away His AI for Free. Here's Why [video]
+        </a>
+        <div class="source-badge">
+          <i class="fab fa-hacker-news"></i>
+          <span>Hacker News</span>
+        </div>
+      </div>
+
+      <div class="article-meta">
+        <div class="meta-item">
+          <i class="far fa-clock"></i>
+          <span>2026-12-04 01:12</span>
+        </div>
+        <div class="meta-item">
+          <i class="fas fa-external-link-alt"></i>
+          <a href="https://www.youtube.com/watch?v=e9w-cutHG4c" target="_blank">阅读原文</a>
+        </div>
+      </div>
+
+      
+      <div class="article-summary">
+        <div class="summary-label">
+          <i class="fas fa-robot"></i>
+          <span>内容摘要</span>
+        </div>
+        <div class="summary-text">Hacker News 文章 | 1 点赞 | 0 评论 | 链接: https://www.youtube.com/watch?v=e9w-cutHG4c</div>
+      </div>
+      
+    </div>
+  
+    <div class="article-card" data-source="Hacker News">
+      <div class="article-header">
+        <a href="https://drawsolve.com/blog/building-with-ai" target="_blank" class="article-title">
+          I Quit Big Tech to Build with AI – Both the Doomers and Hype Crowd Are Wrong
+        </a>
+        <div class="source-badge">
+          <i class="fab fa-hacker-news"></i>
+          <span>Hacker News</span>
+        </div>
+      </div>
+
+      <div class="article-meta">
+        <div class="meta-item">
+          <i class="far fa-clock"></i>
+          <span>2026-12-04 00:55</span>
+        </div>
+        <div class="meta-item">
+          <i class="fas fa-external-link-alt"></i>
+          <a href="https://drawsolve.com/blog/building-with-ai" target="_blank">阅读原文</a>
+        </div>
+      </div>
+
+      
+      <div class="article-summary">
+        <div class="summary-label">
+          <i class="fas fa-robot"></i>
+          <span>内容摘要</span>
+        </div>
+        <div class="summary-text">Hacker News 文章 | 15 点赞 | 3 评论 | 链接: https://drawsolve.com/blog/building-with-ai</div>
+      </div>
+      
+    </div>
+  
+    <div class="article-card" data-source="Hacker News">
+      <div class="article-header">
+        <a href="https://www.economist.com/business/2026/12/03/what-bill-gates-expects-from-ai" target="_blank" class="article-title">
+          What Bill Gates Expects from AI
+        </a>
+        <div class="source-badge">
+          <i class="fab fa-hacker-news"></i>
+          <span>Hacker News</span>
+        </div>
+      </div>
+
+      <div class="article-meta">
+        <div class="meta-item">
+          <i class="far fa-clock"></i>
+          <span>2026-12-04 00:35</span>
+        </div>
+        <div class="meta-item">
+          <i class="fas fa-external-link-alt"></i>
+          <a href="https://www.economist.com/business/2026/12/03/what-bill-gates-expects-from-ai" target="_blank">阅读原文</a>
+        </div>
+      </div>
+
+      
+      <div class="article-summary">
+        <div class="summary-label">
+          <i class="fas fa-robot"></i>
+          <span>内容摘要</span>
+        </div>
+        <div class="summary-text">Hacker News 文章 | 1 点赞 | 0 评论 | 链接: https://www.economist.com/business/2026/12/03/what-bill-gates-expects-from-ai</div>
+      </div>
+      
+    </div>
+  
+    <div class="article-card" data-source="Hacker News">
+      <div class="article-header">
+        <a href="https://www.vincirufus.com/en/posts/post-quantum-cryptography-ai-merely-moved-the-deadline/" target="_blank" class="article-title">
+          Post Quantum Cryptography: AI merely moved the deadline
+        </a>
+        <div class="source-badge">
+          <i class="fab fa-hacker-news"></i>
+          <span>Hacker News</span>
+        </div>
+      </div>
+
+      <div class="article-meta">
+        <div class="meta-item">
+          <i class="far fa-clock"></i>
+          <span>2026-12-04 00:30</span>
+        </div>
+        <div class="meta-item">
+          <i class="fas fa-external-link-alt"></i>
+          <a href="https://www.vincirufus.com/en/posts/post-quantum-cryptography-ai-merely-moved-the-deadline/" target="_blank">阅读原文</a>
+        </div>
+      </div>
+
+      
+      <div class="article-summary">
+        <div class="summary-label">
+          <i class="fas fa-robot"></i>
+          <span>内容摘要</span>
+        </div>
+        <div class="summary-text">Hacker News 文章 | 2 点赞 | 0 评论 | 链接: https://www.vincirufus.com/en/posts/post-quantum-cryptography-ai-merely-moved-the-deadline/</div>
+      </div>
+      
+    </div>
+  
+    <div class="article-card" data-source="Hacker News">
+      <div class="article-header">
+        <a href="https://mixpanel.com/blog/agent-vs-human-queries/" target="_blank" class="article-title">
+          Mixpanel: AI agent now run more queries than humans do
+        </a>
+        <div class="source-badge">
+          <i class="fab fa-hacker-news"></i>
+          <span>Hacker News</span>
+        </div>
+      </div>
+
+      <div class="article-meta">
+        <div class="meta-item">
+          <i class="far fa-clock"></i>
+          <span>2026-12-04 00:16</span>
+        </div>
+        <div class="meta-item">
+          <i class="fas fa-external-link-alt"></i>
+          <a href="https://mixpanel.com/blog/agent-vs-human-queries/" target="_blank">阅读原文</a>
+        </div>
+      </div>
+
+      
+      <div class="article-summary">
+        <div class="summary-label">
+          <i class="fas fa-robot"></i>
+          <span>内容摘要</span>
+        </div>
+        <div class="summary-text">Hacker News 文章 | 1 点赞 | 0 评论 | 链接: https://mixpanel.com/blog/agent-vs-human-queries/</div>
+      </div>
+      
+    </div>
+  
+    <div class="article-card" data-source="Hacker News">
+      <div class="article-header">
+        <a href="https://labs.scale.com/blog/rsi-bench" target="_blank" class="article-title">
+          RSI Bench: Measuring Whether AI Agents Can Improve Themselves
+        </a>
+        <div class="source-badge">
+          <i class="fab fa-hacker-news"></i>
+          <span>Hacker News</span>
+        </div>
+      </div>
+
+      <div class="article-meta">
+        <div class="meta-item">
+          <i class="far fa-clock"></i>
+          <span>2026-12-04 00:16</span>
+        </div>
+        <div class="meta-item">
+          <i class="fas fa-external-link-alt"></i>
+          <a href="https://labs.scale.com/blog/rsi-bench" target="_blank">阅读原文</a>
+        </div>
+      </div>
+
+      
+      <div class="article-summary">
+        <div class="summary-label">
+          <i class="fas fa-robot"></i>
+          <span>内容摘要</span>
+        </div>
+        <div class="summary-text">Hacker News 文章 | 2 点赞 | 0 评论 | 链接: https://labs.scale.com/blog/rsi-bench</div>
+      </div>
+      
+    </div>
+  
+    <div class="article-card" data-source="Hacker News">
+      <div class="article-header">
+        <a href="https://mostlovedproduct.com/" target="_blank" class="article-title">
+          Show HN: Collect and triage feedback from users and AI agents
+        </a>
+        <div class="source-badge">
+          <i class="fab fa-hacker-news"></i>
+          <span>Hacker News</span>
+        </div>
+      </div>
+
+      <div class="article-meta">
+        <div class="meta-item">
+          <i class="far fa-clock"></i>
+          <span>2026-12-04 00:12</span>
+        </div>
+        <div class="meta-item">
+          <i class="fas fa-external-link-alt"></i>
+          <a href="https://mostlovedproduct.com/" target="_blank">阅读原文</a>
+        </div>
+      </div>
+
+      
+      <div class="article-summary">
+        <div class="summary-label">
+          <i class="fas fa-robot"></i>
+          <span>内容摘要</span>
+        </div>
+        <div class="summary-text">Hacker News 文章 - Hey HN! AI is changing the relationship people have with products. First, as vibe coding solutions b...</div>
+      </div>
+      
+    </div>
+  
+    <div class="article-card" data-source="Hacker News">
+      <div class="article-header">
+        <a href="https://www.semafor.com/article/12/03/2026/why-salesforce-stopped-reporting-ai-revenue" target="_blank" class="article-title">
+          Why Salesforce stopped reporting AI revenue
+        </a>
+        <div class="source-badge">
+          <i class="fab fa-hacker-news"></i>
+          <span>Hacker News</span>
+        </div>
+      </div>
+
+      <div class="article-meta">
+        <div class="meta-item">
+          <i class="far fa-clock"></i>
+          <span>2026-12-03 23:49</span>
+        </div>
+        <div class="meta-item">
+          <i class="fas fa-external-link-alt"></i>
+          <a href="https://www.semafor.com/article/12/03/2026/why-salesforce-stopped-reporting-ai-revenue" target="_blank">阅读原文</a>
+        </div>
+      </div>
+
+      
+      <div class="article-summary">
+        <div class="summary-label">
+          <i class="fas fa-robot"></i>
+          <span>内容摘要</span>
+        </div>
+        <div class="summary-text">Hacker News 文章 | 6 点赞 | 3 评论 | 链接: https://www.semafor.com/article/12/03/2026/why-salesforce-stopped-reporting-ai-revenue</div>
+      </div>
+      
+    </div>
+  
+    <div class="article-card" data-source="Hacker News">
+      <div class="article-header">
+        <a href="https://reports.weforum.org/docs/WEF_Future_of_Jobs_Report_2027.pdf" target="_blank" class="article-title">
+          WEF: AI to create 217M jobs, destroy 128M by 2032 [pdf]
+        </a>
+        <div class="source-badge">
+          <i class="fab fa-hacker-news"></i>
+          <span>Hacker News</span>
+        </div>
+      </div>
+
+      <div class="article-meta">
+        <div class="meta-item">
+          <i class="far fa-clock"></i>
+          <span>2026-12-03 23:45</span>
+        </div>
+        <div class="meta-item">
+          <i class="fas fa-external-link-alt"></i>
+          <a href="https://reports.weforum.org/docs/WEF_Future_of_Jobs_Report_2027.pdf" target="_blank">阅读原文</a>
+        </div>
+      </div>
+
+      
+      <div class="article-summary">
+        <div class="summary-label">
+          <i class="fas fa-robot"></i>
+          <span>内容摘要</span>
+        </div>
+        <div class="summary-text">Hacker News 文章 | 1 点赞 | 0 评论 | 链接: https://reports.weforum.org/docs/WEF_Future_of_Jobs_Report_2027.pdf</div>
+      </div>
+      
+    </div>
+  
+    <div class="article-card" data-source="Hacker News">
+      <div class="article-header">
+        <a href="https://www.deepcutnews.com/p/from-brisbane-to-brimbank-israeli" target="_blank" class="article-title">
+          From Brisbane to Brimbank – Israeli AI in operation at public swimming pools
+        </a>
+        <div class="source-badge">
+          <i class="fab fa-hacker-news"></i>
+          <span>Hacker News</span>
+        </div>
+      </div>
+
+      <div class="article-meta">
+        <div class="meta-item">
+          <i class="far fa-clock"></i>
+          <span>2026-12-03 23:45</span>
+        </div>
+        <div class="meta-item">
+          <i class="fas fa-external-link-alt"></i>
+          <a href="https://www.deepcutnews.com/p/from-brisbane-to-brimbank-israeli" target="_blank">阅读原文</a>
+        </div>
+      </div>
+
+      
+      <div class="article-summary">
+        <div class="summary-label">
+          <i class="fas fa-robot"></i>
+          <span>内容摘要</span>
+        </div>
+        <div class="summary-text">Hacker News 文章 | 1 点赞 | 0 评论 | 链接: https://www.deepcutnews.com/p/from-brisbane-to-brimbank-israeli</div>
+      </div>
+      
+    </div>
+  
+    <div class="article-card" data-source="Hacker News">
+      <div class="article-header">
+        <a href="https://www.kipiiler.me/blog/seven-agents-one-dragon" target="_blank" class="article-title">
+          Agents from 4 AI lab work together to slain ender dragon
+        </a>
+        <div class="source-badge">
+          <i class="fab fa-hacker-news"></i>
+          <span>Hacker News</span>
+        </div>
+      </div>
+
+      <div class="article-meta">
+        <div class="meta-item">
+          <i class="far fa-clock"></i>
+          <span>2026-12-03 23:41</span>
+        </div>
+        <div class="meta-item">
+          <i class="fas fa-external-link-alt"></i>
+          <a href="https://www.kipiiler.me/blog/seven-agents-one-dragon" target="_blank">阅读原文</a>
+        </div>
+      </div>
+
+      
+      <div class="article-summary">
+        <div class="summary-label">
+          <i class="fas fa-robot"></i>
+          <span>内容摘要</span>
+        </div>
+        <div class="summary-text">Hacker News 文章 | 1 点赞 | 0 评论 | 链接: https://www.kipiiler.me/blog/seven-agents-one-dragon</div>
+      </div>
+      
+    </div>
+  
+    <div class="article-card" data-source="Hacker News">
+      <div class="article-header">
+        <a href="https://www.cbc.ca/news/canada/doordash-cyberattack-personal-info-accessed-9.7447175" target="_blank" class="article-title">
+          DoorDash says customer data was accessed in AI-assisted cybersecurity breach
+        </a>
+        <div class="source-badge">
+          <i class="fab fa-hacker-news"></i>
+          <span>Hacker News</span>
+        </div>
+      </div>
+
+      <div class="article-meta">
+        <div class="meta-item">
+          <i class="far fa-clock"></i>
+          <span>2026-12-03 23:41</span>
+        </div>
+        <div class="meta-item">
+          <i class="fas fa-external-link-alt"></i>
+          <a href="https://www.cbc.ca/news/canada/doordash-cyberattack-personal-info-accessed-9.7447175" target="_blank">阅读原文</a>
+        </div>
+      </div>
+
+      
+      <div class="article-summary">
+        <div class="summary-label">
+          <i class="fas fa-robot"></i>
+          <span>内容摘要</span>
+        </div>
+        <div class="summary-text">Hacker News 文章 | 7 点赞 | 0 评论 | 链接: https://www.cbc.ca/news/canada/doordash-cyberattack-personal-info-accessed-9.7447175</div>
+      </div>
+      
+    </div>
+  
+    <div class="article-card" data-source="Hacker News">
+      <div class="article-header">
+        <a href="https://www.pedbench.com" target="_blank" class="article-title">
+          Ped-Bench: Best AI agent scores 39% on real engineering design tasks
+        </a>
+        <div class="source-badge">
+          <i class="fab fa-hacker-news"></i>
+          <span>Hacker News</span>
+        </div>
+      </div>
+
+      <div class="article-meta">
+        <div class="meta-item">
+          <i class="far fa-clock"></i>
+          <span>2026-12-03 23:25</span>
+        </div>
+        <div class="meta-item">
+          <i class="fas fa-external-link-alt"></i>
+          <a href="https://www.pedbench.com" target="_blank">阅读原文</a>
+        </div>
+      </div>
+
+      
+      <div class="article-summary">
+        <div class="summary-label">
+          <i class="fas fa-robot"></i>
+          <span>内容摘要</span>
+        </div>
+        <div class="summary-text">Hacker News 文章 | 3 点赞 | 2 评论 | 链接: https://www.pedbench.com</div>
+      </div>
+      
+    </div>
+  
+    <div class="article-card" data-source="Hacker News">
+      <div class="article-header">
+        <a href="https://www.rnz.co.nz/news/world/2995197/don-t-panic-but-this-is-not-a-drill-ai-is-upending-everything-we-knew-about-data-security" target="_blank" class="article-title">
+          AI is upending everything we knew about data security
+        </a>
+        <div class="source-badge">
+          <i class="fab fa-hacker-news"></i>
+          <span>Hacker News</span>
+        </div>
+      </div>
+
+      <div class="article-meta">
+        <div class="meta-item">
+          <i class="far fa-clock"></i>
+          <span>2026-12-03 23:22</span>
+        </div>
+        <div class="meta-item">
+          <i class="fas fa-external-link-alt"></i>
+          <a href="https://www.rnz.co.nz/news/world/2995197/don-t-panic-but-this-is-not-a-drill-ai-is-upending-everything-we-knew-about-data-security" target="_blank">阅读原文</a>
+        </div>
+      </div>
+
+      
+      <div class="article-summary">
+        <div class="summary-label">
+          <i class="fas fa-robot"></i>
+          <span>内容摘要</span>
+        </div>
+        <div class="summary-text">Hacker News 文章 | 6 点赞 | 1 评论 | 链接: https://www.rnz.co.nz/news/world/2995197/don-t-panic-but-this-is-not-a-drill-ai-is-upending-everything-we-knew-about-data-security</div>
+      </div>
+      
+    </div>
+  
+    <div class="article-card" data-source="Hacker News">
+      <div class="article-header">
+        <a href="https://namirsab.dev/blog/ai-brain-fry-what-worked-for-me/" target="_blank" class="article-title">
+          AI Brain Fry: What worked for me
+        </a>
+        <div class="source-badge">
+          <i class="fab fa-hacker-news"></i>
+          <span>Hacker News</span>
+        </div>
+      </div>
+
+      <div class="article-meta">
+        <div class="meta-item">
+          <i class="far fa-clock"></i>
+          <span>2026-12-03 23:13</span>
+        </div>
+        <div class="meta-item">
+          <i class="fas fa-external-link-alt"></i>
+          <a href="https://namirsab.dev/blog/ai-brain-fry-what-worked-for-me/" target="_blank">阅读原文</a>
+        </div>
+      </div>
+
+      
+      <div class="article-summary">
+        <div class="summary-label">
+          <i class="fas fa-robot"></i>
+          <span>内容摘要</span>
+        </div>
+        <div class="summary-text">Hacker News 文章 | 1 点赞 | 0 评论 | 链接: https://namirsab.dev/blog/ai-brain-fry-what-worked-for-me/</div>
+      </div>
+      
+    </div>
+  
+    <div class="article-card" data-source="Hacker News">
+      <div class="article-header">
+        <a href="https://carbonswarm.dakota-lock.chatgpt.site/" target="_blank" class="article-title">
+          Show HN: CarbonSwarm – AI agents claim and check carbon-capture accounting tasks
+        </a>
+        <div class="source-badge">
+          <i class="fab fa-hacker-news"></i>
+          <span>Hacker News</span>
+        </div>
+      </div>
+
+      <div class="article-meta">
+        <div class="meta-item">
+          <i class="far fa-clock"></i>
+          <span>2026-12-03 23:05</span>
+        </div>
+        <div class="meta-item">
+          <i class="fas fa-external-link-alt"></i>
+          <a href="https://carbonswarm.dakota-lock.chatgpt.site/" target="_blank">阅读原文</a>
+        </div>
+      </div>
+
+      
+      <div class="article-summary">
+        <div class="summary-label">
+          <i class="fas fa-robot"></i>
+          <span>内容摘要</span>
+        </div>
+        <div class="summary-text">Hacker News 文章 | 1 点赞 | 0 评论 | 链接: https://carbonswarm.dakota-lock.chatgpt.site/</div>
+      </div>
+      
+    </div>
+  
+    <div class="article-card" data-source="Hacker News">
+      <div class="article-header">
+        <a href="https://www.gamesradar.com/games/grand-theft-auto/gta-6-pc-port-hits-a-snag-after-dev-admits-theyve-burned-their-companys-weekly-ai-limit-your-organization-has-disabled-claude-subscription-access/" target="_blank" class="article-title">
+          GTA 6 PC port hits a snag after dev admits "burned" their company's AI limit
+        </a>
+        <div class="source-badge">
+          <i class="fab fa-hacker-news"></i>
+          <span>Hacker News</span>
+        </div>
+      </div>
+
+      <div class="article-meta">
+        <div class="meta-item">
+          <i class="far fa-clock"></i>
+          <span>2026-12-03 23:02</span>
+        </div>
+        <div class="meta-item">
+          <i class="fas fa-external-link-alt"></i>
+          <a href="https://www.gamesradar.com/games/grand-theft-auto/gta-6-pc-port-hits-a-snag-after-dev-admits-theyve-burned-their-companys-weekly-ai-limit-your-organization-has-disabled-claude-subscription-access/" target="_blank">阅读原文</a>
+        </div>
+      </div>
+
+      
+      <div class="article-summary">
+        <div class="summary-label">
+          <i class="fas fa-robot"></i>
+          <span>内容摘要</span>
+        </div>
+        <div class="summary-text">Hacker News 文章 | 5 点赞 | 0 评论 | 链接: https://www.gamesradar.com/games/grand-theft-auto/gta-6-pc-port-hits-a-snag-after-dev-admits-theyve-burned-their-companys-weekly-ai-limit-your-organization-has-disab...</div>
+      </div>
+      
+    </div>
+  
+    <div class="article-card" data-source="Hacker News">
+      <div class="article-header">
+        <a href="https://spectrum.ieee.org/ai-safety-aviation-lessons" target="_blank" class="article-title">
+          AI Safety Has a Lot to Learn from Aviation
+        </a>
+        <div class="source-badge">
+          <i class="fab fa-hacker-news"></i>
+          <span>Hacker News</span>
+        </div>
+      </div>
+
+      <div class="article-meta">
+        <div class="meta-item">
+          <i class="far fa-clock"></i>
+          <span>2026-12-03 22:53</span>
+        </div>
+        <div class="meta-item">
+          <i class="fas fa-external-link-alt"></i>
+          <a href="https://spectrum.ieee.org/ai-safety-aviation-lessons" target="_blank">阅读原文</a>
+        </div>
+      </div>
+
+      
+      <div class="article-summary">
+        <div class="summary-label">
+          <i class="fas fa-robot"></i>
+          <span>内容摘要</span>
+        </div>
+        <div class="summary-text">Hacker News 文章 | 3 点赞 | 1 评论 | 链接: https://spectrum.ieee.org/ai-safety-aviation-lessons</div>
+      </div>
+      
+    </div>
+  
+    <div class="article-card" data-source="Hacker News">
+      <div class="article-header">
+        <a href="https://ideas.fin.ai/p/from-ai-code-review-to-pr-approval" target="_blank" class="article-title">
+          From AI code review to PR approval at Fin
+        </a>
+        <div class="source-badge">
+          <i class="fab fa-hacker-news"></i>
+          <span>Hacker News</span>
+        </div>
+      </div>
+
+      <div class="article-meta">
+        <div class="meta-item">
+          <i class="far fa-clock"></i>
+          <span>2026-12-03 22:47</span>
+        </div>
+        <div class="meta-item">
+          <i class="fas fa-external-link-alt"></i>
+          <a href="https://ideas.fin.ai/p/from-ai-code-review-to-pr-approval" target="_blank">阅读原文</a>
+        </div>
+      </div>
+
+      
+      <div class="article-summary">
+        <div class="summary-label">
+          <i class="fas fa-robot"></i>
+          <span>内容摘要</span>
+        </div>
+        <div class="summary-text">Hacker News 文章 | 1 点赞 | 1 评论 | 链接: https://ideas.fin.ai/p/from-ai-code-review-to-pr-approval</div>
+      </div>
+      
+    </div>
+  
+    <div class="article-card" data-source="Hacker News">
+      <div class="article-header">
+        <a href="https://www.easytomato.com/ai-map" target="_blank" class="article-title">
+          Show HN: AI Map Harness – A map generate by AI
+        </a>
+        <div class="source-badge">
+          <i class="fab fa-hacker-news"></i>
+          <span>Hacker News</span>
+        </div>
+      </div>
+
+      <div class="article-meta">
+        <div class="meta-item">
+          <i class="far fa-clock"></i>
+          <span>2026-12-03 22:36</span>
+        </div>
+        <div class="meta-item">
+          <i class="fas fa-external-link-alt"></i>
+          <a href="https://www.easytomato.com/ai-map" target="_blank">阅读原文</a>
+        </div>
+      </div>
+
+      
+      <div class="article-summary">
+        <div class="summary-label">
+          <i class="fas fa-robot"></i>
+          <span>内容摘要</span>
+        </div>
+        <div class="summary-text">Hacker News 文章 | 3 点赞 | 3 评论 | 链接: https://www.easytomato.com/ai-map</div>
+      </div>
+      
+    </div>
+  
+    <div class="article-card" data-source="Hacker News">
+      <div class="article-header">
+        <a href="https://arxiv.org/abs/2612.02638" target="_blank" class="article-title">
+          AI Agents Enable Mass Profiling
+        </a>
+        <div class="source-badge">
+          <i class="fab fa-hacker-news"></i>
+          <span>Hacker News</span>
+        </div>
+      </div>
+
+      <div class="article-meta">
+        <div class="meta-item">
+          <i class="far fa-clock"></i>
+          <span>2026-12-03 22:29</span>
+        </div>
+        <div class="meta-item">
+          <i class="fas fa-external-link-alt"></i>
+          <a href="https://arxiv.org/abs/2612.02638" target="_blank">阅读原文</a>
+        </div>
+      </div>
+
+      
+      <div class="article-summary">
+        <div class="summary-label">
+          <i class="fas fa-robot"></i>
+          <span>内容摘要</span>
+        </div>
+        <div class="summary-text">Hacker News 文章 | 3 点赞 | 1 评论 | 链接: https://arxiv.org/abs/2612.02638</div>
+      </div>
+      
+    </div>
+  
+    <div class="article-card" data-source="Hacker News">
+      <div class="article-header">
+        <a href="https://www.techdirt.com/2026/12/03/ny-state-issues-5-year-ban-on-ai-chatbot-toys-after-plushies-dole-out-info-on-gang-rape/" target="_blank" class="article-title">
+          NY State Issues 5 Year Ban on AI Chatbot Toys
+        </a>
+        <div class="source-badge">
+          <i class="fab fa-hacker-news"></i>
+          <span>Hacker News</span>
+        </div>
+      </div>
+
+      <div class="article-meta">
+        <div class="meta-item">
+          <i class="far fa-clock"></i>
+          <span>2026-12-03 22:08</span>
+        </div>
+        <div class="meta-item">
+          <i class="fas fa-external-link-alt"></i>
+          <a href="https://www.techdirt.com/2026/12/03/ny-state-issues-5-year-ban-on-ai-chatbot-toys-after-plushies-dole-out-info-on-gang-rape/" target="_blank">阅读原文</a>
+        </div>
+      </div>
+
+      
+      <div class="article-summary">
+        <div class="summary-label">
+          <i class="fas fa-robot"></i>
+          <span>内容摘要</span>
+        </div>
+        <div class="summary-text">Hacker News 文章 | 3 点赞 | 1 评论 | 链接: https://www.techdirt.com/2026/12/03/ny-state-issues-5-year-ban-on-ai-chatbot-toys-after-plushies-dole-out-info-on-gang-rape/</div>
+      </div>
+      
+    </div>
+  
+    <div class="article-card" data-source="Hacker News">
+      <div class="article-header">
+        <a href="https://github.com/ADevBelgie/zmb-audit" target="_blank" class="article-title">
+          Show HN: Zmb-audit – Zero-dep Python AST auditor for AI-generated dead code
+        </a>
+        <div class="source-badge">
+          <i class="fab fa-hacker-news"></i>
+          <span>Hacker News</span>
+        </div>
+      </div>
+
+      <div class="article-meta">
+        <div class="meta-item">
+          <i class="far fa-clock"></i>
+          <span>2026-12-03 21:51</span>
+        </div>
+        <div class="meta-item">
+          <i class="fas fa-external-link-alt"></i>
+          <a href="https://github.com/ADevBelgie/zmb-audit" target="_blank">阅读原文</a>
+        </div>
+      </div>
+
+      
+      <div class="article-summary">
+        <div class="summary-label">
+          <i class="fas fa-robot"></i>
+          <span>内容摘要</span>
+        </div>
+        <div class="summary-text">Hacker News 文章 | 2 点赞 | 0 评论 | 链接: https://github.com/ADevBelgie/zmb-audit</div>
+      </div>
+      
+    </div>
+  
+    <div class="article-card" data-source="Hacker News">
+      <div class="article-header">
+        <a href="https://github.com/dominikbraun/openlune" target="_blank" class="article-title">
+          Show HN: OpenLune: AI Development Environments as Code
+        </a>
+        <div class="source-badge">
+          <i class="fab fa-hacker-news"></i>
+          <span>Hacker News</span>
+        </div>
+      </div>
+
+      <div class="article-meta">
+        <div class="meta-item">
+          <i class="far fa-clock"></i>
+          <span>2026-12-03 21:45</span>
+        </div>
+        <div class="meta-item">
+          <i class="fas fa-external-link-alt"></i>
+          <a href="https://github.com/dominikbraun/openlune" target="_blank">阅读原文</a>
+        </div>
+      </div>
+
+      
+      <div class="article-summary">
+        <div class="summary-label">
+          <i class="fas fa-robot"></i>
+          <span>内容摘要</span>
+        </div>
+        <div class="summary-text">Hacker News 文章 | 2 点赞 | 1 评论 | 链接: https://github.com/dominikbraun/openlune</div>
+      </div>
+      
+    </div>
+  
+    <div class="article-card" data-source="Hacker News">
+      <div class="article-header">
+        <a href="https://www.nytimes.com/2026/12/03/us/cybersecurity-encryption-ai-nsa.html" target="_blank" class="article-title">
+          Amazon, Anthropic, Google and Others Urge Encryption Updates over AI Concerns
+        </a>
+        <div class="source-badge">
+          <i class="fab fa-hacker-news"></i>
+          <span>Hacker News</span>
+        </div>
+      </div>
+
+      <div class="article-meta">
+        <div class="meta-item">
+          <i class="far fa-clock"></i>
+          <span>2026-12-03 21:11</span>
+        </div>
+        <div class="meta-item">
+          <i class="fas fa-external-link-alt"></i>
+          <a href="https://www.nytimes.com/2026/12/03/us/cybersecurity-encryption-ai-nsa.html" target="_blank">阅读原文</a>
+        </div>
+      </div>
+
+      
+      <div class="article-summary">
+        <div class="summary-label">
+          <i class="fas fa-robot"></i>
+          <span>内容摘要</span>
+        </div>
+        <div class="summary-text">Hacker News 文章 | 3 点赞 | 0 评论 | 链接: https://www.nytimes.com/2026/12/03/us/cybersecurity-encryption-ai-nsa.html</div>
+      </div>
+      
+    </div>
+  
+    <div class="article-card" data-source="Hacker News">
+      <div class="article-header">
+        <a href="https://cameronmpalmer.com/blog/ai-doesnt-mean-what-you-think-it-does/" target="_blank" class="article-title">
+          AI Doesn't Mean What You Think It Does
+        </a>
+        <div class="source-badge">
+          <i class="fab fa-hacker-news"></i>
+          <span>Hacker News</span>
+        </div>
+      </div>
+
+      <div class="article-meta">
+        <div class="meta-item">
+          <i class="far fa-clock"></i>
+          <span>2026-12-03 21:04</span>
+        </div>
+        <div class="meta-item">
+          <i class="fas fa-external-link-alt"></i>
+          <a href="https://cameronmpalmer.com/blog/ai-doesnt-mean-what-you-think-it-does/" target="_blank">阅读原文</a>
+        </div>
+      </div>
+
+      
+      <div class="article-summary">
+        <div class="summary-label">
+          <i class="fas fa-robot"></i>
+          <span>内容摘要</span>
+        </div>
+        <div class="summary-text">Hacker News 文章 | 4 点赞 | 1 评论 | 链接: https://cameronmpalmer.com/blog/ai-doesnt-mean-what-you-think-it-does/</div>
+      </div>
+      
+    </div>
+  
+    <div class="article-card" data-source="Hacker News">
+      <div class="article-header">
+        <a href="https://www.wsj.com/tech/ai/mistral-targets-automotive-sector-with-new-ai-crash-prediction-model-aebf3d84" target="_blank" class="article-title">
+          Mistral to release crash prediction AI model
+        </a>
+        <div class="source-badge">
+          <i class="fab fa-hacker-news"></i>
+          <span>Hacker News</span>
+        </div>
+      </div>
+
+      <div class="article-meta">
+        <div class="meta-item">
+          <i class="far fa-clock"></i>
+          <span>2026-12-03 20:59</span>
+        </div>
+        <div class="meta-item">
+          <i class="fas fa-external-link-alt"></i>
+          <a href="https://www.wsj.com/tech/ai/mistral-targets-automotive-sector-with-new-ai-crash-prediction-model-aebf3d84" target="_blank">阅读原文</a>
+        </div>
+      </div>
+
+      
+      <div class="article-summary">
+        <div class="summary-label">
+          <i class="fas fa-robot"></i>
+          <span>内容摘要</span>
+        </div>
+        <div class="summary-text">Hacker News 文章 | 2 点赞 | 0 评论 | 链接: https://www.wsj.com/tech/ai/mistral-targets-automotive-sector-with-new-ai-crash-prediction-model-aebf3d84</div>
+      </div>
+      
+    </div>
+  
+    <div class="article-card" data-source="Hacker News">
+      <div class="article-header">
+        <a href="https://eastsidewatch.com/news/2026/11/redmond-police-secretly-implemented-ai-mass-surveillance/" target="_blank" class="article-title">
+          Redmond WA Police secretly implemented AI mass surveillance
+        </a>
+        <div class="source-badge">
+          <i class="fab fa-hacker-news"></i>
+          <span>Hacker News</span>
+        </div>
+      </div>
+
+      <div class="article-meta">
+        <div class="meta-item">
+          <i class="far fa-clock"></i>
+          <span>2026-12-03 20:58</span>
+        </div>
+        <div class="meta-item">
+          <i class="fas fa-external-link-alt"></i>
+          <a href="https://eastsidewatch.com/news/2026/11/redmond-police-secretly-implemented-ai-mass-surveillance/" target="_blank">阅读原文</a>
+        </div>
+      </div>
+
+      
+      <div class="article-summary">
+        <div class="summary-label">
+          <i class="fas fa-robot"></i>
+          <span>内容摘要</span>
+        </div>
+        <div class="summary-text">Hacker News 文章 | 218 点赞 | 203 评论 | 链接: https://eastsidewatch.com/news/2026/11/redmond-police-secretly-implemented-ai-mass-surveillance/</div>
+      </div>
+      
+    </div>
+  
+    <div class="article-card" data-source="Hacker News">
+      <div class="article-header">
+        <a href="https://smart-ass-ai.biz/" target="_blank" class="article-title">
+          So Many AI Agent Startups So We Created SmartAss AI
+        </a>
+        <div class="source-badge">
+          <i class="fab fa-hacker-news"></i>
+          <span>Hacker News</span>
+        </div>
+      </div>
+
+      <div class="article-meta">
+        <div class="meta-item">
+          <i class="far fa-clock"></i>
+          <span>2026-12-03 20:53</span>
+        </div>
+        <div class="meta-item">
+          <i class="fas fa-external-link-alt"></i>
+          <a href="https://smart-ass-ai.biz/" target="_blank">阅读原文</a>
+        </div>
+      </div>
+
+      
+      <div class="article-summary">
+        <div class="summary-label">
+          <i class="fas fa-robot"></i>
+          <span>内容摘要</span>
+        </div>
+        <div class="summary-text">Hacker News 文章 | 1 点赞 | 0 评论 | 链接: https://smart-ass-ai.biz/</div>
+      </div>
+      
+    </div>
+  
+    <div class="article-card" data-source="Hacker News">
+      <div class="article-header">
+        <a href="https://www.wired.com/story/all-hands-on-deck-how-to-understand-the-nsas-and-big-techs-encryption-warnings/" target="_blank" class="article-title">
+          How to Understand the NSA's and Big Tech's AI Encryption Warnings
+        </a>
+        <div class="source-badge">
+          <i class="fab fa-hacker-news"></i>
+          <span>Hacker News</span>
+        </div>
+      </div>
+
+      <div class="article-meta">
+        <div class="meta-item">
+          <i class="far fa-clock"></i>
+          <span>2026-12-03 20:18</span>
+        </div>
+        <div class="meta-item">
+          <i class="fas fa-external-link-alt"></i>
+          <a href="https://www.wired.com/story/all-hands-on-deck-how-to-understand-the-nsas-and-big-techs-encryption-warnings/" target="_blank">阅读原文</a>
+        </div>
+      </div>
+
+      
+      <div class="article-summary">
+        <div class="summary-label">
+          <i class="fas fa-robot"></i>
+          <span>内容摘要</span>
+        </div>
+        <div class="summary-text">Hacker News 文章 | 3 点赞 | 0 评论 | 链接: https://www.wired.com/story/all-hands-on-deck-how-to-understand-the-nsas-and-big-techs-encryption-warnings/</div>
+      </div>
+      
+    </div>
+  
     <div class="article-card" data-source="Huxiu">
       <div class="article-header">
-        <a href="https://www.huxiu.com/article/4910434.html?f=rss" target="_blank" class="article-title">
-           人工智能技术推动产业升级5 
+        <a href="https://www.huxiu.com/article/4910792.html?f=rss" target="_blank" class="article-title">
+           创业第二年，我们的2026 
         </a>
         <div class="source-badge">
           <i class="fas fa-paw"></i>
@@ -498,11 +1496,11 @@
       <div class="article-meta">
         <div class="meta-item">
           <i class="far fa-clock"></i>
-          <span>2026-12-02 21:31</span>
+          <span>2026-12-04 01:03</span>
         </div>
         <div class="meta-item">
           <i class="fas fa-external-link-alt"></i>
-          <a href="https://www.huxiu.com/article/4910434.html?f=rss" target="_blank">阅读原文</a>
+          <a href="https://www.huxiu.com/article/4910792.html?f=rss" target="_blank">阅读原文</a>
         </div>
       </div>
 
@@ -512,15 +1510,15 @@
           <i class="fas fa-robot"></i>
           <span>内容摘要</span>
         </div>
-        <div class="summary-text">人工智能技术正在推动产业升级。</div>
+        <div class="summary-text">本文来自微信公众号：橘AI，作者：橘AI，题图来自：AI生成 今天是 2026 年 12 月 4 日，火星电波成立两周年。 站在年底回望，今年 AI 技术的发展蒸蒸日上，但在 AI 行业里的人却普遍觉得很难，很卷，很痛。 从外部环境来说，今年绝对不能用好来形容。 这世界有两个神，一个是以 A 社为首的大模型之神，一个是以 B 社为首的时间之神。 大模型之神的目标是吞噬一切智力工作。 时间之神的目标...</div>
       </div>
       
     </div>
   
     <div class="article-card" data-source="Huxiu">
       <div class="article-header">
-        <a href="https://www.huxiu.com/article/4910431.html?f=rss" target="_blank" class="article-title">
-           与世行前副行长Basu的访谈：逆全球化，AI消灭劳动价值，全民基本股权 
+        <a href="https://www.huxiu.com/article/4910795.html?f=rss" target="_blank" class="article-title">
+           AI3D，等一个Seedance时刻 
         </a>
         <div class="source-badge">
           <i class="fas fa-paw"></i>
@@ -531,11 +1529,11 @@
       <div class="article-meta">
         <div class="meta-item">
           <i class="far fa-clock"></i>
-          <span>2026-12-02 20:19</span>
+          <span>2026-12-04 00:57</span>
         </div>
         <div class="meta-item">
           <i class="fas fa-external-link-alt"></i>
-          <a href="https://www.huxiu.com/article/4910431.html?f=rss" target="_blank">阅读原文</a>
+          <a href="https://www.huxiu.com/article/4910795.html?f=rss" target="_blank">阅读原文</a>
         </div>
       </div>
 
@@ -545,15 +1543,15 @@
           <i class="fas fa-robot"></i>
           <span>内容摘要</span>
         </div>
-        <div class="summary-text">本文来自微信公众号： 培风客 ，作者：Odysseus 在差不多两个月前的外滩年会上，感谢CF40研究播客团队的邀请，我有幸去采访前任世界银行副行长和首席经济学家Kaushik Basu，并把它做成一个播客。 首先想说的是，我真的很喜欢Basu教授，他是一个理想主义者，他在2012年接任林毅夫教授担任世行的首席经济学家，在那之前他是印度政府的首席顾问，而他没有太多从政的经验，他一直以来致力于抗击贫...</div>
+        <div class="summary-text">本文来自微信公众号： 定焦One ，作者：定焦One团队，编辑：魏佳，原文标题：《AI 3D，等一个Seedance时刻》 头部公司估值百亿，AI 3D还在寻找爆发点。 定焦One（dingjiaoone）原创 AI 3D赛道迎来了一波密集更新。 12月2日，即梦AI全球首发Seed3D 3.0，支持多视角图片生成3D模型，生成的3D资产可直接接入3D导演台，用于调整人物走位和镜头运动。 此前一周...</div>
       </div>
       
     </div>
   
     <div class="article-card" data-source="Huxiu">
       <div class="article-header">
-        <a href="https://www.huxiu.com/article/4910425.html?f=rss" target="_blank" class="article-title">
-           1.5 亿用户的阿福，走出了医学院考场 
+        <a href="https://www.huxiu.com/article/4910790.html?f=rss" target="_blank" class="article-title">
+           阶跃星辰，还不是一家第一梯队大模型公司 
         </a>
         <div class="source-badge">
           <i class="fas fa-paw"></i>
@@ -564,11 +1562,11 @@
       <div class="article-meta">
         <div class="meta-item">
           <i class="far fa-clock"></i>
-          <span>2026-12-02 19:08</span>
+          <span>2026-12-04 00:31</span>
         </div>
         <div class="meta-item">
           <i class="fas fa-external-link-alt"></i>
-          <a href="https://www.huxiu.com/article/4910425.html?f=rss" target="_blank">阅读原文</a>
+          <a href="https://www.huxiu.com/article/4910790.html?f=rss" target="_blank">阅读原文</a>
         </div>
       </div>
 
@@ -578,30 +1576,30 @@
           <i class="fas fa-robot"></i>
           <span>内容摘要</span>
         </div>
-        <div class="summary-text">本文来自微信公众号： 智见 Time ，作者：李浩，原文标题：《1.5 亿用户的阿福，走出了医学院考场》 11月22日，在2026蚂蚁阿福医疗健康生态大会上，阿福宣布推出医生版推出PC工作台，并接入威科集团旗下的循证医学工具UpToDate，进一步进入医生的日常工作场景。 对于AI在医疗领域的前景，蚂蚁集团CEO韩歆毅颇有期待。在演讲中，韩歆毅表示，借助AI，一位名医的思路可以触达成百上千位青年医...</div>
+        <div class="summary-text">本文来自微信公众号： 潮涌AI ，作者：潮涌AI编辑部 12月1日，阶跃星辰发布旗舰基座模型Step 5，并宣布其获得Artificial Analysis综合智能指数40分，“在已知参数规模低于万亿的参评模型中位居第一”。 这个排名可以证明Step 5的技术能力，却回答不了阶跃星辰是不是一家第一梯队公司。 我们的判断是：技术上，阶跃具备第一梯队模型能力；业务生态上，它还不是第一梯队；综合看，阶跃...</div>
       </div>
       
     </div>
   
-    <div class="article-card" data-source="OpenAI">
+    <div class="article-card" data-source="Huxiu">
       <div class="article-header">
-        <a href="https://openai.com/index/the-demand-for-frontier-intelligence" target="_blank" class="article-title">
-          The demand for frontier intelligence
+        <a href="https://www.huxiu.com/article/4910785.html?f=rss" target="_blank" class="article-title">
+           谈谈欧盟的电车“配额制” 
         </a>
         <div class="source-badge">
-          <i class="fas fa-microchip"></i>
-          <span>OpenAI</span>
+          <i class="fas fa-paw"></i>
+          <span>Huxiu</span>
         </div>
       </div>
 
       <div class="article-meta">
         <div class="meta-item">
           <i class="far fa-clock"></i>
-          <span>2026-12-02 20:00</span>
+          <span>2026-12-04 00:26</span>
         </div>
         <div class="meta-item">
           <i class="fas fa-external-link-alt"></i>
-          <a href="https://openai.com/index/the-demand-for-frontier-intelligence" target="_blank">阅读原文</a>
+          <a href="https://www.huxiu.com/article/4910785.html?f=rss" target="_blank">阅读原文</a>
         </div>
       </div>
 
@@ -611,30 +1609,30 @@
           <i class="fas fa-robot"></i>
           <span>内容摘要</span>
         </div>
-        <div class="summary-text">OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.</div>
+        <div class="summary-text">本文来自微信公众号： 唐僧的碎碎念 ，作者：唐二僧，题图来自：AI生成 果然大A要连续涨需要的前置条件实在是太多了：欧盟从12月1日起实行的电车的“配额制”，又让一众车厂和电池厂带头把指数砸了个跟头。 配额制的具体内容不讲了，稍微关注的都能搜得到，大致意思是在接下来200天里中国向欧盟出口的电车（不含增程式）不能超过35万辆，相较于现在的出口量大约削减了60%（在欧洲本土生产的不在此限制范围内）。...</div>
       </div>
       
     </div>
   
-    <div class="article-card" data-source="OpenAI">
+    <div class="article-card" data-source="Huxiu">
       <div class="article-header">
-        <a href="https://openai.com/index/bringing-dots-to-more-people-in-chatgpt" target="_blank" class="article-title">
-          Bringing dots to more people in ChatGPT
+        <a href="https://www.huxiu.com/article/4910789.html?f=rss" target="_blank" class="article-title">
+           数学刚被AI“攻陷”，物理学家会是下一批吗？ 
         </a>
         <div class="source-badge">
-          <i class="fas fa-microchip"></i>
-          <span>OpenAI</span>
+          <i class="fas fa-paw"></i>
+          <span>Huxiu</span>
         </div>
       </div>
 
       <div class="article-meta">
         <div class="meta-item">
           <i class="far fa-clock"></i>
-          <span>2026-12-02 00:00</span>
+          <span>2026-12-04 00:20</span>
         </div>
         <div class="meta-item">
           <i class="fas fa-external-link-alt"></i>
-          <a href="https://openai.com/index/bringing-dots-to-more-people-in-chatgpt" target="_blank">阅读原文</a>
+          <a href="https://www.huxiu.com/article/4910789.html?f=rss" target="_blank">阅读原文</a>
         </div>
       </div>
 
@@ -644,30 +1642,30 @@
           <i class="fas fa-robot"></i>
           <span>内容摘要</span>
         </div>
-        <div class="summary-text">Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.</div>
+        <div class="summary-text">本文来自微信公众号： 返朴 ，作者：任平生 2026年秋天，AI在数学领域高歌猛进，逼得数学家通宵翻看文稿，生怕毕生的研究一夜作废。如今，它攻进了物理学。奇怪的是，站在最前沿的物理学家却出奇平静。真正睡不着的，是还在物理学台阶上的年轻人。 本文收录于合集学界观察与指南 2026年春天，印度班加罗尔国际理论科学中心的物理学家苏夫拉特·拉朱（Suvrat Raju），给AI出了一道题。 题目来自他自己...</div>
       </div>
       
     </div>
   
-    <div class="article-card" data-source="The Verge">
+    <div class="article-card" data-source="Huxiu">
       <div class="article-header">
-        <a href="https://www.theverge.com/tech/1048977/google-gemini-4-live-launch" target="_blank" class="article-title">
-          Google says its new Gemini 4 voice model is faster — and can speak before you do
+        <a href="https://www.huxiu.com/article/4910788.html?f=rss" target="_blank" class="article-title">
+           中国机器人进入“苹果模式”：大脑自己造，身体全国造 
         </a>
         <div class="source-badge">
-          <i class="fas fa-satellite"></i>
-          <span>The Verge</span>
+          <i class="fas fa-paw"></i>
+          <span>Huxiu</span>
         </div>
       </div>
 
       <div class="article-meta">
         <div class="meta-item">
           <i class="far fa-clock"></i>
-          <span>2026-12-02 19:01</span>
+          <span>2026-12-04 00:17</span>
         </div>
         <div class="meta-item">
           <i class="fas fa-external-link-alt"></i>
-          <a href="https://www.theverge.com/tech/1048977/google-gemini-4-live-launch" target="_blank">阅读原文</a>
+          <a href="https://www.huxiu.com/article/4910788.html?f=rss" target="_blank">阅读原文</a>
         </div>
       </div>
 
@@ -677,30 +1675,30 @@
           <i class="fas fa-robot"></i>
           <span>内容摘要</span>
         </div>
-        <div class="summary-text">Google is launching Gemini 4 Live, the latest version of its voice AI model that the company says can respond three times faster than the previous generation. As part of this update, Google is rolling...</div>
+        <div class="summary-text">本文来自微信公众号： TOP创新区研究院 ，作者：创新区研究组 如果你注意看，每一部iPhone的背面，都印着一行小字： Designed by Apple in California.Assembled in China. 这行字背后，是两张很不一样的利润表。 2025年，替苹果组装iPhone的鸿海，全年毛利率是6.15%。 而苹果的毛利率，常年在46%上下。 同一部手机， 画图纸的公司和拧螺...</div>
       </div>
       
     </div>
   
-    <div class="article-card" data-source="The Verge">
+    <div class="article-card" data-source="Huxiu">
       <div class="article-header">
-        <a href="https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked" target="_blank" class="article-title">
-          Instagram bans ‘unlabeled realistic AI content’ from recommendations
+        <a href="https://www.huxiu.com/article/4910786.html?f=rss" target="_blank" class="article-title">
+           谷歌与AWS自研芯片外售，算力供给再重构 
         </a>
         <div class="source-badge">
-          <i class="fas fa-satellite"></i>
-          <span>The Verge</span>
+          <i class="fas fa-paw"></i>
+          <span>Huxiu</span>
         </div>
       </div>
 
       <div class="article-meta">
         <div class="meta-item">
           <i class="far fa-clock"></i>
-          <span>2026-12-02 16:00</span>
+          <span>2026-12-04 00:10</span>
         </div>
         <div class="meta-item">
           <i class="fas fa-external-link-alt"></i>
-          <a href="https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked" target="_blank">阅读原文</a>
+          <a href="https://www.huxiu.com/article/4910786.html?f=rss" target="_blank">阅读原文</a>
         </div>
       </div>
 
@@ -710,30 +1708,30 @@
           <i class="fas fa-robot"></i>
           <span>内容摘要</span>
         </div>
-        <div class="summary-text">Creators will be notified if Instagram detects and restricts unlabeled AI content. | Image: Meta Meta is introducing new rules to help Instagram and Facebook users avoid seeing AI fakes in their feed ...</div>
+        <div class="summary-text">本文来自微信公众号： TechSugar ，作者：谈芯 美东时间2026年4月29日，Alphabet第一季度财报电话会议上，CEO皮查伊公开确认，谷歌将开始向“精选客户”出售其自研张量处理器TPU，供他们部署在自有数据中心。约五个月后，AWS CEO安迪·贾西在2026年10月29日的财报电话会上正式表态，计划从2027年底开始向外部客户出售Trainium AI加速器，交付形式预期为开箱即用的...</div>
       </div>
       
     </div>
   
-    <div class="article-card" data-source="The Verge">
+    <div class="article-card" data-source="Huxiu">
       <div class="article-header">
-        <a href="https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign" target="_blank" class="article-title">
-          OpenAI just dropped the cost of Dots by $80 a month
+        <a href="https://www.huxiu.com/article/4910783.html?f=rss" target="_blank" class="article-title">
+           SAP拟裁员万人，软件行业新一轮裁员潮来了？ 
         </a>
         <div class="source-badge">
-          <i class="fas fa-satellite"></i>
-          <span>The Verge</span>
+          <i class="fas fa-paw"></i>
+          <span>Huxiu</span>
         </div>
       </div>
 
       <div class="article-meta">
         <div class="meta-item">
           <i class="far fa-clock"></i>
-          <span>2026-12-02 14:30</span>
+          <span>2026-12-04 00:08</span>
         </div>
         <div class="meta-item">
           <i class="fas fa-external-link-alt"></i>
-          <a href="https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign" target="_blank">阅读原文</a>
+          <a href="https://www.huxiu.com/article/4910783.html?f=rss" target="_blank">阅读原文</a>
         </div>
       </div>
 
@@ -743,30 +1741,30 @@
           <i class="fas fa-robot"></i>
           <span>内容摘要</span>
         </div>
-        <div class="summary-text">Screenshots of the new activity tracker coming to OpenAI’s Dots. OpenAI's Dots AI agents will be available on ChatGPT's $20-per-month Plus tier beginning today, the company announced. OpenAI originall...</div>
+        <div class="summary-text">本文来自微信公众号： ToB老人家 ，作者：王戴明 SAP传出了一条令人意外的消息。 据彭博社报道，SAP正在考虑一项可能涉及至少1万个岗位的裁员方案，约占其全球员工总数的9%，涉及产品、工程、销售等团队。 为什么说意外？ 因为SAP刚交出了一份不错的财报。 今年第三季度，SAP营收达到102.7亿欧元，同比增长13%；非IFRS营业利润达到30.3亿欧元，同比增长18%。 两项指标都超出了市场预...</div>
       </div>
       
     </div>
   
-    <div class="article-card" data-source="The Verge">
+    <div class="article-card" data-source="Huxiu">
       <div class="article-header">
-        <a href="https://www.theverge.com/tech/1048580/google-favorites-search-news-discover-ai-summaries" target="_blank" class="article-title">
-          Google makes it easier to find your favorite websites in Search, Discover, and AI Mode
+        <a href="https://www.huxiu.com/article/4910780.html?f=rss" target="_blank" class="article-title">
+           币圈血洗，网安暴涨，量子狂飙 
         </a>
         <div class="source-badge">
-          <i class="fas fa-satellite"></i>
-          <span>The Verge</span>
+          <i class="fas fa-paw"></i>
+          <span>Huxiu</span>
         </div>
       </div>
 
       <div class="article-meta">
         <div class="meta-item">
           <i class="far fa-clock"></i>
-          <span>2026-12-02 12:27</span>
+          <span>2026-12-04 00:02</span>
         </div>
         <div class="meta-item">
           <i class="fas fa-external-link-alt"></i>
-          <a href="https://www.theverge.com/tech/1048580/google-favorites-search-news-discover-ai-summaries" target="_blank">阅读原文</a>
+          <a href="https://www.huxiu.com/article/4910780.html?f=rss" target="_blank">阅读原文</a>
         </div>
       </div>
 
@@ -776,30 +1774,30 @@
           <i class="fas fa-robot"></i>
           <span>内容摘要</span>
         </div>
-        <div class="summary-text">Favorite sources will be marked with a blue tick badge in Google’s AI Mode and AI Overviews results. | Image: Google Google is rolling out Search updates that aim to surface more of your preferred web...</div>
+        <div class="summary-text">本文来自微信公众号： 锦缎 ，作者：ABC 币圈血洗，网安暴涨，量子狂飙。这是过去24小时全球市场行情的暴风眼。 这件事先从1994年说起。 那年有个数学家叫Peter Shor，提出一种量子算法，能在多项式时间里解大数分解和离散对数。翻译成普通人的话就是：比特币签名用的椭圆曲线，在量子计算机面前留着一个理论上的后门，能从公钥倒推出私钥，然后冒充你去签名。这个后门从1994年起就是公开的，三十多年...</div>
       </div>
       
     </div>
   
-    <div class="article-card" data-source="The Verge">
+    <div class="article-card" data-source="Huxiu">
       <div class="article-header">
-        <a href="https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history" target="_blank" class="article-title">
-          Google will allow you to opt out of AI training without losing your search history
+        <a href="https://www.huxiu.com/article/4910779.html?f=rss" target="_blank" class="article-title">
+           马化腾、冯骥先后发声，游戏业会被AI抹平吗？ 
         </a>
         <div class="source-badge">
-          <i class="fas fa-satellite"></i>
-          <span>The Verge</span>
+          <i class="fas fa-paw"></i>
+          <span>Huxiu</span>
         </div>
       </div>
 
       <div class="article-meta">
         <div class="meta-item">
           <i class="far fa-clock"></i>
-          <span>2026-12-01 22:15</span>
+          <span>2026-12-04 00:02</span>
         </div>
         <div class="meta-item">
           <i class="fas fa-external-link-alt"></i>
-          <a href="https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history" target="_blank">阅读原文</a>
+          <a href="https://www.huxiu.com/article/4910779.html?f=rss" target="_blank">阅读原文</a>
         </div>
       </div>
 
@@ -809,58 +1807,173 @@
           <i class="fas fa-robot"></i>
           <span>内容摘要</span>
         </div>
-        <div class="summary-text">Google is rolling out a new setting that lets you block its AI models from training on your activity without turning off your search history, as reported earlier by TechCrunch. It's a reversal of a po...</div>
+        <div class="summary-text">本文来自微信公众号： 锦缎 ，作者：星禾 上周末，冯骥发了一篇约八千字的长文《后AI时代最重要的问题》，把《GTA6》的资本狂欢和AI批量做游戏的现实，称作同一件事的一体两面。再往前，马化腾在腾讯财报电话会上多次谈到AI对游戏业务的改造。中国游戏业分量最重的两位大佬先后开口，指向同一个判断：游戏行业已经在AI的波及下发生巨变。 巨变可能来自外部，AI漫剧、AI短剧正用更廉价的内容抢夺用户的娱乐时间...</div>
       </div>
       
     </div>
   
-    <div class="article-card" data-source="Hugging Face">
+    <div class="article-card" data-source="Huxiu">
       <div class="article-header">
-        <a href="https://huggingface.co/blog/allenai/molmoweb2" target="_blank" class="article-title">
-          Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning
+        <a href="https://www.huxiu.com/article/4910703.html?f=rss" target="_blank" class="article-title">
+           湖南零食帮：把价格打穿，然后被价格困住 
         </a>
         <div class="source-badge">
-          <i class="fas fa-face-smile"></i>
-          <span>Hugging Face</span>
+          <i class="fas fa-paw"></i>
+          <span>Huxiu</span>
         </div>
       </div>
 
       <div class="article-meta">
         <div class="meta-item">
           <i class="far fa-clock"></i>
-          <span>2026-12-02 15:59</span>
+          <span>2026-12-03 23:27</span>
         </div>
         <div class="meta-item">
           <i class="fas fa-external-link-alt"></i>
-          <a href="https://huggingface.co/blog/allenai/molmoweb2" target="_blank">阅读原文</a>
+          <a href="https://www.huxiu.com/article/4910703.html?f=rss" target="_blank">阅读原文</a>
         </div>
       </div>
 
       
+      <div class="article-summary">
+        <div class="summary-label">
+          <i class="fas fa-robot"></i>
+          <span>内容摘要</span>
+        </div>
+        <div class="summary-text">出品｜虎嗅商业消费组 作者｜李佳琪 编辑｜苗正卿 题图｜AI生图 全国每卖出3份休闲食品，就有1份出自湖南；每卖出5份休闲熟食，就有3份是湘味。 数据来源：湖南省商务厅、三家公司2025年年报 2026年，新鲜零食成了零售圈最热的赛道之一。金粒门5月首出湖南、10月开进上海；几多全一年内从不足70家扩至260余家，喊出全年600到1000家的目标；鸣鸣很忙在武汉试水“有推荐”，绝味食品在长沙、成都...</div>
+      </div>
+      
     </div>
   
-    <div class="article-card" data-source="Hugging Face">
+    <div class="article-card" data-source="Huxiu">
       <div class="article-header">
-        <a href="https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual" target="_blank" class="article-title">
-          EVA-Bench Goes Multilingual: What English Scores Don't Tell You
+        <a href="https://www.huxiu.com/article/4910761.html?f=rss" target="_blank" class="article-title">
+           起底卫视排播表“续命账”：黄金档老剧占7成，新节目不到4% 
         </a>
         <div class="source-badge">
-          <i class="fas fa-face-smile"></i>
-          <span>Hugging Face</span>
+          <i class="fas fa-paw"></i>
+          <span>Huxiu</span>
         </div>
       </div>
 
       <div class="article-meta">
         <div class="meta-item">
           <i class="far fa-clock"></i>
-          <span>2026-12-02 15:06</span>
+          <span>2026-12-03 23:23</span>
         </div>
         <div class="meta-item">
           <i class="fas fa-external-link-alt"></i>
-          <a href="https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual" target="_blank">阅读原文</a>
+          <a href="https://www.huxiu.com/article/4910761.html?f=rss" target="_blank">阅读原文</a>
         </div>
       </div>
 
+      
+      <div class="article-summary">
+        <div class="summary-label">
+          <i class="fas fa-robot"></i>
+          <span>内容摘要</span>
+        </div>
+        <div class="summary-text">本文来自微信公众号： 娱乐资本论 ，作者：葱脑，策划：吴立湘，题图来自：AI生成 如果你在2026年的某个工作日打开家里的电视，拿着遥控器把全国31家省级卫视从头按到尾，很可能会产生一种奇异的时空错觉： 换到辽宁卫视，梅婷和郭涛正在演2014年的《父母爱情》；按到海南卫视，苗圃穿着2012年的铠甲在《穆桂英挂帅》，下一档是雷佳音2014年的《飞哥大英雄》；跳到甘肃卫视，张子健正穿着黑色风衣在快二十...</div>
+      </div>
+      
+    </div>
+  
+    <div class="article-card" data-source="Huxiu">
+      <div class="article-header">
+        <a href="https://www.huxiu.com/article/4910775.html?f=rss" target="_blank" class="article-title">
+           审慎的抵抗：AI时代的新卢德主义 
+        </a>
+        <div class="source-badge">
+          <i class="fas fa-paw"></i>
+          <span>Huxiu</span>
+        </div>
+      </div>
+
+      <div class="article-meta">
+        <div class="meta-item">
+          <i class="far fa-clock"></i>
+          <span>2026-12-03 23:08</span>
+        </div>
+        <div class="meta-item">
+          <i class="fas fa-external-link-alt"></i>
+          <a href="https://www.huxiu.com/article/4910775.html?f=rss" target="_blank">阅读原文</a>
+        </div>
+      </div>
+
+      
+      <div class="article-summary">
+        <div class="summary-label">
+          <i class="fas fa-robot"></i>
+          <span>内容摘要</span>
+        </div>
+        <div class="summary-text">本文来自微信公众号： 老孙荐读 ，作者：立平坐看云起 在很长时间里，卢德主义常被主流话语简化为愚昧、盲目敌视机器的代名词。 然而，诞生于20世纪后期的新卢德主义，早已超越了简单的砸机器式的暴力行动，而将反思的矛头从单一的生产工具延伸至整套现代技术体系。在通用人工智能加速迭代、技术奇点论甚嚣尘上的背景下，这股思潮为我们理解技术、资本与人的关系，提供了一条不可替代的反思路径。 从老卢德主义到新卢德主义...</div>
+      </div>
+      
+    </div>
+  
+    <div class="article-card" data-source="Huxiu">
+      <div class="article-header">
+        <a href="https://www.huxiu.com/article/4910774.html?f=rss" target="_blank" class="article-title">
+           一家化妆品公司，花了1000万欧元买Token 
+        </a>
+        <div class="source-badge">
+          <i class="fas fa-paw"></i>
+          <span>Huxiu</span>
+        </div>
+      </div>
+
+      <div class="article-meta">
+        <div class="meta-item">
+          <i class="far fa-clock"></i>
+          <span>2026-12-03 23:07</span>
+        </div>
+        <div class="meta-item">
+          <i class="fas fa-external-link-alt"></i>
+          <a href="https://www.huxiu.com/article/4910774.html?f=rss" target="_blank">阅读原文</a>
+        </div>
+      </div>
+
+      
+      <div class="article-summary">
+        <div class="summary-label">
+          <i class="fas fa-robot"></i>
+          <span>内容摘要</span>
+        </div>
+        <div class="summary-text">本文来自微信公众号： 涌流商业 ，作者：林耕 一家卖口红、香水、面霜的公司，2026年花了1000万欧元购买AI Token。 12月1日，在巴黎举行的欧莱雅资本市场日上，集团首席财务官Christophe Babule透露了这个数字。他特意补充了一句，这还只是欧莱雅自己使用Token的支出，尚未计入零售商及其他合作伙伴的相关开支。 Token是AI模型处理信息的基本计量单位，也是科技公司向客户收...</div>
+      </div>
+      
+    </div>
+  
+    <div class="article-card" data-source="Huxiu">
+      <div class="article-header">
+        <a href="https://www.huxiu.com/article/4910765.html?f=rss" target="_blank" class="article-title">
+           二九八定律 
+        </a>
+        <div class="source-badge">
+          <i class="fas fa-paw"></i>
+          <span>Huxiu</span>
+        </div>
+      </div>
+
+      <div class="article-meta">
+        <div class="meta-item">
+          <i class="far fa-clock"></i>
+          <span>2026-12-03 16:09</span>
+        </div>
+        <div class="meta-item">
+          <i class="fas fa-external-link-alt"></i>
+          <a href="https://www.huxiu.com/article/4910765.html?f=rss" target="_blank">阅读原文</a>
+        </div>
+      </div>
+
+      
+      <div class="article-summary">
+        <div class="summary-label">
+          <i class="fas fa-robot"></i>
+          <span>内容摘要</span>
+        </div>
+        <div class="summary-text">本文来自微信公众号： 秦朔朋友圈 ，作者：朱兆一 晚上11点，一个结束了一天工作的年轻人躺在床上，打开手机，开始看短剧。豪门恩怨、重生逆袭，几十秒一个反转，几分钟一个高潮。 不知不觉，三个小时过去了。 这样的青年何其多，却又何止青年。全民沉迷AI短剧，已经成为2026年的年度现象。AI短剧所代表的娱乐正在变得越来越便宜，但是掌握娱乐生产和分发渠道的企业却正在变得越来越富有，越来越有权势。 这或许是...</div>
+      </div>
       
     </div>
   
@@ -878,7 +1991,7 @@
       <div class="article-meta">
         <div class="meta-item">
           <i class="far fa-clock"></i>
-          <span>2026-12-02 00:00</span>
+          <span>2026-12-04 00:00</span>
         </div>
         <div class="meta-item">
           <i class="fas fa-external-link-alt"></i>
@@ -897,13 +2010,459 @@
       
     </div>
   
+    <div class="article-card" data-source="The Verge">
+      <div class="article-header">
+        <a href="https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors" target="_blank" class="article-title">
+          Rumors of the encryption AI apocalypse keep coming
+        </a>
+        <div class="source-badge">
+          <i class="fas fa-satellite"></i>
+          <span>The Verge</span>
+        </div>
+      </div>
+
+      <div class="article-meta">
+        <div class="meta-item">
+          <i class="far fa-clock"></i>
+          <span>2026-12-03 22:59</span>
+        </div>
+        <div class="meta-item">
+          <i class="fas fa-external-link-alt"></i>
+          <a href="https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors" target="_blank">阅读原文</a>
+        </div>
+      </div>
+
+      
+      <div class="article-summary">
+        <div class="summary-label">
+          <i class="fas fa-robot"></i>
+          <span>内容摘要</span>
+        </div>
+        <div class="summary-text">The warnings have become dire. "Do not ignore this. Do not underestimate it," Cloudflare CEO Matthew Prince wrote on X. "hearing … it's probably over for [Bitcoin]," read a popular X post. More advanc...</div>
+      </div>
+      
+    </div>
+  
+    <div class="article-card" data-source="The Verge">
+      <div class="article-header">
+        <a href="https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate" target="_blank" class="article-title">
+          OpenAI slapped with a human rights complaint over its climate pollution
+        </a>
+        <div class="source-badge">
+          <i class="fas fa-satellite"></i>
+          <span>The Verge</span>
+        </div>
+      </div>
+
+      <div class="article-meta">
+        <div class="meta-item">
+          <i class="far fa-clock"></i>
+          <span>2026-12-03 20:22</span>
+        </div>
+        <div class="meta-item">
+          <i class="fas fa-external-link-alt"></i>
+          <a href="https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate" target="_blank">阅读原文</a>
+        </div>
+      </div>
+
+      
+      <div class="article-summary">
+        <div class="summary-label">
+          <i class="fas fa-robot"></i>
+          <span>内容摘要</span>
+        </div>
+        <div class="summary-text">OpenAI is failing to prevent "human rights harms" brought on by the effects of energy-hungry AI data centers on climate change, a new complaint filed with the United Nations Human Rights Council alleg...</div>
+      </div>
+      
+    </div>
+  
+    <div class="article-card" data-source="The Verge">
+      <div class="article-header">
+        <a href="https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming" target="_blank" class="article-title">
+          Google has a new game-making tool for ‘co-creation’ with AI
+        </a>
+        <div class="source-badge">
+          <i class="fas fa-satellite"></i>
+          <span>The Verge</span>
+        </div>
+      </div>
+
+      <div class="article-meta">
+        <div class="meta-item">
+          <i class="far fa-clock"></i>
+          <span>2026-12-03 18:00</span>
+        </div>
+        <div class="meta-item">
+          <i class="fas fa-external-link-alt"></i>
+          <a href="https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming" target="_blank">阅读原文</a>
+        </div>
+      </div>
+
+      
+      <div class="article-summary">
+        <div class="summary-label">
+          <i class="fas fa-robot"></i>
+          <span>内容摘要</span>
+        </div>
+        <div class="summary-text">Google is announcing a new experimental AI game-making tool called Pillowfort that's designed for "co-creation with AI," according to a blog post. Pillowfort powered by the Gemini 4 model family, and ...</div>
+      </div>
+      
+    </div>
+  
+    <div class="article-card" data-source="The Verge">
+      <div class="article-header">
+        <a href="https://www.theverge.com/report/1049633/black-friday-cyber-monday-agentic-ai-shopping-test" target="_blank" class="article-title">
+          My AI shopping agent failed me on Black Friday
+        </a>
+        <div class="source-badge">
+          <i class="fas fa-satellite"></i>
+          <span>The Verge</span>
+        </div>
+      </div>
+
+      <div class="article-meta">
+        <div class="meta-item">
+          <i class="far fa-clock"></i>
+          <span>2026-12-03 17:42</span>
+        </div>
+        <div class="meta-item">
+          <i class="fas fa-external-link-alt"></i>
+          <a href="https://www.theverge.com/report/1049633/black-friday-cyber-monday-agentic-ai-shopping-test" target="_blank">阅读原文</a>
+        </div>
+      </div>
+
+      
+      <div class="article-summary">
+        <div class="summary-label">
+          <i class="fas fa-robot"></i>
+          <span>内容摘要</span>
+        </div>
+        <div class="summary-text">Leading up to the holiday shopping season, tech companies have introduced consumer-facing bots that can read a person's email, browse the web, and supposedly make purchases on their behalf. The promis...</div>
+      </div>
+      
+    </div>
+  
+    <div class="article-card" data-source="The Verge">
+      <div class="article-header">
+        <a href="https://www.theverge.com/ai-artificial-intelligence/1049640/linkedin-ai-generated-posts-increase" target="_blank" class="article-title">
+          LinkedIn still has a ton of AI posts
+        </a>
+        <div class="source-badge">
+          <i class="fas fa-satellite"></i>
+          <span>The Verge</span>
+        </div>
+      </div>
+
+      <div class="article-meta">
+        <div class="meta-item">
+          <i class="far fa-clock"></i>
+          <span>2026-12-03 17:30</span>
+        </div>
+        <div class="meta-item">
+          <i class="fas fa-external-link-alt"></i>
+          <a href="https://www.theverge.com/ai-artificial-intelligence/1049640/linkedin-ai-generated-posts-increase" target="_blank">阅读原文</a>
+        </div>
+      </div>
+
+      
+      <div class="article-summary">
+        <div class="summary-label">
+          <i class="fas fa-robot"></i>
+          <span>内容摘要</span>
+        </div>
+        <div class="summary-text">The AI content detection company GPTZero says its results show the percentage of LinkedIn posts it detected as written entirely with AI jumped from about 30 percent in March to 42 percent in July, rep...</div>
+      </div>
+      
+    </div>
+  
+    <div class="article-card" data-source="The Verge">
+      <div class="article-header">
+        <a href="https://www.theverge.com/tech/1049434/amazon-ai-chatbot-toys-removed-safety-concerns" target="_blank" class="article-title">
+          Amazon bans AI toys that taught kids about bondage and finding knives
+        </a>
+        <div class="source-badge">
+          <i class="fas fa-satellite"></i>
+          <span>The Verge</span>
+        </div>
+      </div>
+
+      <div class="article-meta">
+        <div class="meta-item">
+          <i class="far fa-clock"></i>
+          <span>2026-12-03 16:24</span>
+        </div>
+        <div class="meta-item">
+          <i class="fas fa-external-link-alt"></i>
+          <a href="https://www.theverge.com/tech/1049434/amazon-ai-chatbot-toys-removed-safety-concerns" target="_blank">阅读原文</a>
+        </div>
+      </div>
+
+      
+      <div class="article-summary">
+        <div class="summary-label">
+          <i class="fas fa-robot"></i>
+          <span>内容摘要</span>
+        </div>
+        <div class="summary-text">Amazon is cracking down on the sale of AI-enabled toys after researchers found that several examples didn't have appropriate guardrails for interacting with children. The retail giant says sellers of ...</div>
+      </div>
+      
+    </div>
+  
+    <div class="article-card" data-source="The Verge">
+      <div class="article-header">
+        <a href="https://www.theverge.com/tech/1049354/bitcoin-prices-sink-ai-cryptography-security" target="_blank" class="article-title">
+          Bitcoin prices plunge after warnings of AI cryptography risks
+        </a>
+        <div class="source-badge">
+          <i class="fas fa-satellite"></i>
+          <span>The Verge</span>
+        </div>
+      </div>
+
+      <div class="article-meta">
+        <div class="meta-item">
+          <i class="far fa-clock"></i>
+          <span>2026-12-03 15:16</span>
+        </div>
+        <div class="meta-item">
+          <i class="fas fa-external-link-alt"></i>
+          <a href="https://www.theverge.com/tech/1049354/bitcoin-prices-sink-ai-cryptography-security" target="_blank">阅读原文</a>
+        </div>
+      </div>
+
+      
+      <div class="article-summary">
+        <div class="summary-label">
+          <i class="fas fa-robot"></i>
+          <span>内容摘要</span>
+        </div>
+        <div class="summary-text">Bitcoin prices sank to a two-year low after Amazon, Anthropic, Apple, Google, OpenAI, Microsoft, Cloudflare, and Oracle announced support of government guidance to migrate to post-quantum cryptography...</div>
+      </div>
+      
+    </div>
+  
+    <div class="article-card" data-source="The Verge">
+      <div class="article-header">
+        <a href="https://www.theverge.com/podcast/1047236/zocdoc-ceo-oliver-kharraz-healthcare-ai-agents-doctors-medical-web-apps" target="_blank" class="article-title">
+          The head of Zocdoc is preparing for a world without websites
+        </a>
+        <div class="source-badge">
+          <i class="fas fa-satellite"></i>
+          <span>The Verge</span>
+        </div>
+      </div>
+
+      <div class="article-meta">
+        <div class="meta-item">
+          <i class="far fa-clock"></i>
+          <span>2026-12-03 15:00</span>
+        </div>
+        <div class="meta-item">
+          <i class="fas fa-external-link-alt"></i>
+          <a href="https://www.theverge.com/podcast/1047236/zocdoc-ceo-oliver-kharraz-healthcare-ai-agents-doctors-medical-web-apps" target="_blank">阅读原文</a>
+        </div>
+      </div>
+
+      
+      <div class="article-summary">
+        <div class="summary-label">
+          <i class="fas fa-robot"></i>
+          <span>内容摘要</span>
+        </div>
+        <div class="summary-text">Today, I’m talking with Dr. Oliver Kharraz, CEO of Zocdoc, the app that lets you book healthcare appointments. I last talked to Oliver a little over a year ago, and he told me back then he wasn’t worr...</div>
+      </div>
+      
+    </div>
+  
+    <div class="article-card" data-source="The Verge">
+      <div class="article-header">
+        <a href="https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement" target="_blank" class="article-title">
+          Anthropic, OpenAI, and others push for urgent upgrade to advanced encryption
+        </a>
+        <div class="source-badge">
+          <i class="fas fa-satellite"></i>
+          <span>The Verge</span>
+        </div>
+      </div>
+
+      <div class="article-meta">
+        <div class="meta-item">
+          <i class="far fa-clock"></i>
+          <span>2026-12-03 10:28</span>
+        </div>
+        <div class="meta-item">
+          <i class="fas fa-external-link-alt"></i>
+          <a href="https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement" target="_blank">阅读原文</a>
+        </div>
+      </div>
+
+      
+      <div class="article-summary">
+        <div class="summary-label">
+          <i class="fas fa-robot"></i>
+          <span>内容摘要</span>
+        </div>
+        <div class="summary-text">An alliance of major US tech giants is calling for organizations to swiftly adopt advanced encryption standards across their systems, backing US government ‌guidance for bolstering protections in ligh...</div>
+      </div>
+      
+    </div>
+  
+    <div class="article-card" data-source="Hugging Face">
+      <div class="article-header">
+        <a href="https://huggingface.co/blog/allenai/molmo3" target="_blank" class="article-title">
+          Molmo 3: Bringing 3D understanding and grounding to an open vision-language model
+        </a>
+        <div class="source-badge">
+          <i class="fas fa-face-smile"></i>
+          <span>Hugging Face</span>
+        </div>
+      </div>
+
+      <div class="article-meta">
+        <div class="meta-item">
+          <i class="far fa-clock"></i>
+          <span>2026-12-03 15:55</span>
+        </div>
+        <div class="meta-item">
+          <i class="fas fa-external-link-alt"></i>
+          <a href="https://huggingface.co/blog/allenai/molmo3" target="_blank">阅读原文</a>
+        </div>
+      </div>
+
+      
+    </div>
+  
+    <div class="article-card" data-source="Hugging Face">
+      <div class="article-header">
+        <a href="https://huggingface.co/blog/qvac/visionpsy2-blog" target="_blank" class="article-title">
+          VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs
+        </a>
+        <div class="source-badge">
+          <i class="fas fa-face-smile"></i>
+          <span>Hugging Face</span>
+        </div>
+      </div>
+
+      <div class="article-meta">
+        <div class="meta-item">
+          <i class="far fa-clock"></i>
+          <span>2026-12-03 05:01</span>
+        </div>
+        <div class="meta-item">
+          <i class="fas fa-external-link-alt"></i>
+          <a href="https://huggingface.co/blog/qvac/visionpsy2-blog" target="_blank">阅读原文</a>
+        </div>
+      </div>
+
+      
+    </div>
+  
+    <div class="article-card" data-source="OpenAI">
+      <div class="article-header">
+        <a href="https://openai.com/business/customer-stories/intuit" target="_blank" class="article-title">
+          Intuit and OpenAI build NightFalcon to secure complex workflows
+        </a>
+        <div class="source-badge">
+          <i class="fas fa-microchip"></i>
+          <span>OpenAI</span>
+        </div>
+      </div>
+
+      <div class="article-meta">
+        <div class="meta-item">
+          <i class="far fa-clock"></i>
+          <span>2026-12-03 14:00</span>
+        </div>
+        <div class="meta-item">
+          <i class="fas fa-external-link-alt"></i>
+          <a href="https://openai.com/business/customer-stories/intuit" target="_blank">阅读原文</a>
+        </div>
+      </div>
+
+      
+      <div class="article-summary">
+        <div class="summary-label">
+          <i class="fas fa-robot"></i>
+          <span>内容摘要</span>
+        </div>
+        <div class="summary-text">NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.</div>
+      </div>
+      
+    </div>
+  
+    <div class="article-card" data-source="OpenAI">
+      <div class="article-header">
+        <a href="https://openai.com/index/how-we-measure-alignment" target="_blank" class="article-title">
+          How we measure alignment
+        </a>
+        <div class="source-badge">
+          <i class="fas fa-microchip"></i>
+          <span>OpenAI</span>
+        </div>
+      </div>
+
+      <div class="article-meta">
+        <div class="meta-item">
+          <i class="far fa-clock"></i>
+          <span>2026-12-03 12:00</span>
+        </div>
+        <div class="meta-item">
+          <i class="fas fa-external-link-alt"></i>
+          <a href="https://openai.com/index/how-we-measure-alignment" target="_blank">阅读原文</a>
+        </div>
+      </div>
+
+      
+      <div class="article-summary">
+        <div class="summary-label">
+          <i class="fas fa-robot"></i>
+          <span>内容摘要</span>
+        </div>
+        <div class="summary-text">We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.</div>
+      </div>
+      
+    </div>
+  
+    <div class="article-card" data-source="OpenAI">
+      <div class="article-header">
+        <a href="https://openai.com/business/customer-stories/pillsbury" target="_blank" class="article-title">
+          Pillsbury is rethinking access to its collective legal knowledge
+        </a>
+        <div class="source-badge">
+          <i class="fas fa-microchip"></i>
+          <span>OpenAI</span>
+        </div>
+      </div>
+
+      <div class="article-meta">
+        <div class="meta-item">
+          <i class="far fa-clock"></i>
+          <span>2026-12-03 08:00</span>
+        </div>
+        <div class="meta-item">
+          <i class="fas fa-external-link-alt"></i>
+          <a href="https://openai.com/business/customer-stories/pillsbury" target="_blank">阅读原文</a>
+        </div>
+      </div>
+
+      
+      <div class="article-summary">
+        <div class="summary-label">
+          <i class="fas fa-robot"></i>
+          <span>内容摘要</span>
+        </div>
+        <div class="summary-text">Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.</div>
+      </div>
+      
+    </div>
+  
     </div>
 
     <!-- 页脚 -->
     <footer class="footer">
       <p>本日报由 AI 新闻聚合工具自动生成 · 每天上午 8:30 更新</p>
       <p>关注公众号 <strong>鹤野无岸</strong> 获取每日推送</p>
-      <p>数据来源：Huxiu、OpenAI、The Verge、Hugging Face、Anthropic</p>
+      <p>数据来源：Hacker News、Huxiu、Anthropic、The Verge、Hugging Face、OpenAI</p>
       <p style="margin-top: 10px; font-size: 12px; opacity: 0.7;">
         <i class="fas fa-code"></i> 自由风格 · 设计灵感源于山野与科技的交融
       </p>
